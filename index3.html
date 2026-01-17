@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onkeyup</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="#" class="navbar-logo">Perpustakaan <span>Bestari</span></a>
+
+        <div class="navbar">
+            <a href="index.html">External</a>
+            <a href="index1.html">Embed</a>
+            <a href="index2.html">Inline</a>
+            <a href="index3.html">Onkeyup</a>
+            <a href="index4.html">Onclick</a>
+            <a href="index5.html">Prompt</a>
+        </div>
+    </div>
+    <textarea onkeyup="document.getElementById('counter').innerText = this.value.length"></textarea>
+
+    <p>Panjang: <span id="counter">0</span> karakter</p>
+</body>
+</html>
